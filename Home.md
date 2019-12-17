@@ -9,7 +9,7 @@ I am going to do a 180 on my usual business plan:
 * Now: Get help by making it open source .
 ----------------------------------------
 * Usual:  A functional URL like "appbuilder.cloud".
-* Now:  A goofy name like "Omniradical", but I'd rather have a REALLY goofy name like "Slack" or "Github".
+* Now:  A goofy name like "omniradical.com", but I'd rather have a REALLY goofy name like "slack.com" or "github.com".
 ----------------------------------------
 * Usual:  Charge money.
 * Now:  Free.  Charge only partners who can sponsor development.
