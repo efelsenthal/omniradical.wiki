@@ -16,3 +16,4 @@ I am going to do a 180 on my usual business plan:
 ----------------------------------------
 * Usual: Sole proprietorship.
 * Now:  I just want a small piece of something great.
+---------------------------------------
