@@ -8,7 +8,7 @@ I am going to do a 180 on my usual business plan:
 * Usual: Do coding myself.
 * Now: Get help by making it open source .
 ----------------------------------------
-* Usual:  A functional URL like "appbuilder.cloud".
+* Usual:  A functional URL like "appbuilder.cloud" or "onlineappbuilder.com".
 * Now:  A goofy name like "omniradical.com", but I'd rather have a REALLY goofy name like "slack.com" or "github.com".
 ----------------------------------------
 * Usual:  Charge money.
